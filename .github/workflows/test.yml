@@ -1,0 +1,21 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Rebuild sample and check it is unchanged
+        run: |
+          python -m pipeline.build
+          python - <<'PY'
+          import json, subprocess
+          new = json.load(open("site/map_data.json")); new["meta"].pop("run_id")
+          old = json.loads(subprocess.check_output(["git", "show", "HEAD:site/map_data.json"])); old["meta"].pop("run_id")
+          assert new == old, "site/map_data.json is stale: run python -m pipeline.build and commit"
+          PY
+      - run: python -m pytest -q
