@@ -1,0 +1,24 @@
+name,kind,line,stage,lat,lon,approx
+Metro 4 Cadbury Junction,metro,Metro 4/4A,testing,19.20642,72.97045,no
+Metro 4 Majiwada,metro,Metro 4/4A,testing,19.21156,72.97577,no
+Metro 4 Kapurbawdi (interchange with Line 5),metro,Metro 4/4A + 5,testing,19.22414,72.97742,no
+Metro 4 Tikujiniwadi,metro,Metro 4/4A,testing,19.23836,72.97561,no
+Metro 4 Dongripada,metro,Metro 4/4A,testing,19.25059,72.97326,no
+Metro 4 Vijay Garden,metro,Metro 4/4A,testing,19.25873,72.97013,no
+Metro 4 Kasarvadavli,metro,Metro 4/4A,testing,19.26743,72.96665,no
+Metro 4A Gowniwada,metro,Metro 4/4A,testing,19.27675,72.95823,no
+Metro 4A Gaimukh,metro,Metro 4/4A,testing,19.28443,72.94681,no
+Metro 4 Mahapalika Bhavan Marg,metro,Metro 4 Ph 2,under_construction,19.20125,72.96506,no
+Metro 4 Mulund Check Naka,metro,Metro 4 Ph 2,under_construction,19.18342,72.95084,no
+Metro 5 Balkum,metro,Metro 5,near_completion,19.2207,72.99007,yes
+Ring Metro (Azad Nagar stop),metro,Ring Metro,under_construction,19.24104,72.981,no
+Thane-Borivali tunnel portal (Manpada),road,Tunnel,under_construction,19.23142,72.97382,yes
+Coastal Road (Balkum end),road,Coastal Road,under_construction,19.2207,72.99007,yes
+Coastal Road (Kolshet),road,Coastal Road,under_construction,19.2389,72.99327,yes
+Coastal Road (Waghbil),road,Coastal Road,under_construction,19.26597,72.98477,yes
+Coastal Road (Gaimukh end),road,Coastal Road,under_construction,19.28576,72.93596,yes
+Thane station,rail,Central Railway,operational_existing,19.18648,72.97577,no
+Kalva station,rail,Central Railway,operational_existing,19.19522,72.99633,no
+Mumbra station,rail,Central Railway,operational_existing,19.18994,73.02308,no
+Diva Junction,rail,Central Railway,operational_existing,19.18876,73.04142,no
+Dativali station,rail,Central Railway,operational_existing,19.1871,73.05918,no
