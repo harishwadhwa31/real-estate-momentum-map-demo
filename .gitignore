@@ -1,0 +1,9 @@
+# private inputs: never commit
+data/private/
+*.psv
+# build outputs
+logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
