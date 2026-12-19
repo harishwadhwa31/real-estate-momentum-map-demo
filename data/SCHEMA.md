@@ -18,7 +18,7 @@ All files are UTF-8 CSV with a header row, except `boundary.json`. Coordinates a
 ## Optional (pass the folder with `--extra`)
 
 **projects.csv**: `reg, name, promoter, pin, lat, lon, last_modified`
-- `reg`: either the old format, `P` plus 11 digits (`P51700080732`), or the format used since 2024-25, `P`, a letter and 13 digits (`PR1330002601142`, digits 9 and 10 being the financial year). New-format numbers always count as new supply; old-format ones count when their serial, under the prefix in `config.SERIAL_PREFIX`, reaches `config.NEW_REG_MIN_SERIAL`. Anything else is counted as a bad number and reported.
+- `reg`: either the old format, `P` plus 11 digits (`P51700080732`), or the format used since 2024-25, `P`, a letter and 13 digits (`PR1330002601142`, characters 9 and 10 being the financial year). New-format numbers always count as new supply; old-format ones count when their serial, under the prefix in `config.SERIAL_PREFIX`, reaches `config.NEW_REG_MIN_SERIAL`. Anything else is counted as a bad number and reported.
 - `lat`, `lon`: may be blank. Bad or shared default points are reported, not guessed.
 - `last_modified`: `YYYY-MM-DD`
 

@@ -63,7 +63,7 @@ def build(data_dir, extra_dir, out_path, logs_dir, verbose=True, as_of=None):
             "projects_unplaced": [{k: p[k] for k in ("reg", "name", "promoter", "pin", "last_modified")}
                                   | {"why": p["geo"]} for p in projects if p["geo"] != "ok"],
             "villages": villages,
-            "project_stats": run.report["stages"]["projects"],
+            "project_stats": {k: v for k, v in run.report["stages"]["projects"].items() if k != "seconds"},
         }
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
