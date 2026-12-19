@@ -1,0 +1,224 @@
+{
+ "read": "2026-12-16",
+ "projects": 4269,
+ "undated_other_series": 5,
+ "backlog_2017": 1057,
+ "pre_2017": 0,
+ "checks": [
+  [
+   "411007",
+   85,
+   85,
+   0
+  ],
+  [
+   "411008",
+   8,
+   8,
+   0
+  ],
+  [
+   "411017",
+   164,
+   164,
+   0
+  ],
+  [
+   "411019",
+   47,
+   47,
+   0
+  ],
+  [
+   "411021",
+   340,
+   340,
+   0
+  ],
+  [
+   "411027",
+   177,
+   177,
+   0
+  ],
+  [
+   "411033",
+   622,
+   622,
+   0
+  ],
+  [
+   "411035",
+   49,
+   49,
+   0
+  ],
+  [
+   "411038",
+   436,
+   436,
+   0
+  ],
+  [
+   "411044",
+   70,
+   70,
+   0
+  ],
+  [
+   "411045",
+   719,
+   719,
+   0
+  ],
+  [
+   "411057",
+   649,
+   649,
+   0
+  ],
+  [
+   "411061",
+   47,
+   47,
+   0
+  ],
+  [
+   "412101",
+   612,
+   612,
+   0
+  ],
+  [
+   "412115",
+   244,
+   244,
+   0
+  ]
+ ],
+ "geo": {
+  "outside_box": 440,
+  "ok": 2371,
+  "placeholder": 509,
+  "missing": 949
+ },
+ "window": {
+  "2025": {
+   "core": 101,
+   "west": 71,
+   "estab": 77,
+   "all": 249
+  },
+  "2026": {
+   "core": 115,
+   "west": 103,
+   "estab": 59,
+   "all": 277
+  }
+ },
+ "window_dating": {
+  "encoded": 155,
+  "serial": 94
+ },
+ "by_fy": [
+  {
+   "fy": "2018-19",
+   "n": 311,
+   "core": 181,
+   "west_other": 69,
+   "estab": 61,
+   "redev": 2,
+   "redev_estab": 1,
+   "redev_west": 1,
+   "developers": 264
+  },
+  {
+   "fy": "2019-20",
+   "n": 322,
+   "core": 179,
+   "west_other": 84,
+   "estab": 59,
+   "redev": 3,
+   "redev_estab": 3,
+   "redev_west": 0,
+   "developers": 267
+  },
+  {
+   "fy": "2020-21",
+   "n": 222,
+   "core": 105,
+   "west_other": 63,
+   "estab": 54,
+   "redev": 5,
+   "redev_estab": 5,
+   "redev_west": 0,
+   "developers": 194
+  },
+  {
+   "fy": "2021-22",
+   "n": 401,
+   "core": 178,
+   "west_other": 102,
+   "estab": 121,
+   "redev": 7,
+   "redev_estab": 7,
+   "redev_west": 0,
+   "developers": 354
+  },
+  {
+   "fy": "2022-23",
+   "n": 453,
+   "core": 191,
+   "west_other": 133,
+   "estab": 129,
+   "redev": 19,
+   "redev_estab": 19,
+   "redev_west": 0,
+   "developers": 395
+  },
+  {
+   "fy": "2023-24",
+   "n": 451,
+   "core": 209,
+   "west_other": 115,
+   "estab": 127,
+   "redev": 15,
+   "redev_estab": 13,
+   "redev_west": 2,
+   "developers": 372
+  },
+  {
+   "fy": "2024-25",
+   "n": 395,
+   "core": 168,
+   "west_other": 112,
+   "estab": 115,
+   "redev": 17,
+   "redev_estab": 16,
+   "redev_west": 1,
+   "developers": 350
+  },
+  {
+   "fy": "2025-26",
+   "n": 375,
+   "core": 170,
+   "west_other": 105,
+   "estab": 100,
+   "redev": 18,
+   "redev_estab": 18,
+   "redev_west": 0,
+   "developers": 326
+  },
+  {
+   "fy": "2026-27",
+   "n": 277,
+   "core": 115,
+   "west_other": 103,
+   "estab": 59,
+   "redev": 8,
+   "redev_estab": 6,
+   "redev_west": 2,
+   "developers": 239
+  }
+ ]
+}

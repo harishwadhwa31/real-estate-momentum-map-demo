@@ -6,6 +6,12 @@ A map of Thane city that scores every 300 m zone on how much development is happ
 
 ![The map, shaded by momentum, with the zone card open](docs/screenshot.png)
 
+## West Pune follow-up (December 2026)
+
+The same collection and checks, run on 4,269 MahaRERA projects across 15 West Pune pin codes after a reader asked for it. The result is the opposite of Thane: registrations are moving outward from Hinjewadi, not back into the established city.
+
+Read it here: [West Pune: growth has moved to the edges of Hinjewadi](https://harishwadhwa31.github.io/real-estate-momentum-map-demo/pune/). Analysis code is in [`pune/analysis`](pune/analysis); only aggregate counts are published, not project records.
+
 ## Why
 
 The facts a buyer needs are public: project registrations, metro and road timelines, government rates. They sit on separate portals, one record at a time, and they are not built for software to read. This project joins them into one picture. Tap a zone and it shows how its score was worked out.
@@ -44,7 +50,7 @@ Each build writes `logs/run_report.json` (stage timings, counts, warnings) and `
 
 ## How it was built
 
-I built this with an AI coding agent (Claude) doing most of the engineering under my direction: reading the source portals, writing the pipeline and tests. The pipeline itself makes no model calls. The score is plain arithmetic, so the same inputs always give the same number, and every number can be traced back.
+This is an AI-assisted build aimed at a real problem: public property filings that a buyer cannot read at a glance. An AI coding agent (Claude) did most of the engineering under my direction: reading the source portals, writing the pipeline and tests. I set the rules, the checks and what to trust. One of those checks exposed the 213 projects the first collection had silently missed (see Registration number formats below). The pipeline itself makes no model calls. The score is plain arithmetic, so the same inputs always give the same number, and every number can be traced back.
 
 ## How locations are handled
 
@@ -58,7 +64,7 @@ In the full private run (1,419 projects from 11 Thane pin codes, read 15 Dec 202
 
 ## Registration number formats
 
-MahaRERA changed its registration numbers in 2024-25, from `P51700080732` to forms like `PR1330002601142`, where digits 9 and 10 are the financial year. A collector that matched only the old format dropped every newer project without an error: 213 projects in these 11 pin codes, 15% of the 1,419 listed, and the most recent ones. The pipeline accepts both formats and counts every new-format project as a recent registration, with a test for each. Collection now also checks, pin code by pin code, that the number of projects read matches the count the portal itself reports.
+MahaRERA changed its registration numbers in 2024-25, from `P51700080732` to forms like `PR1330002601142`, where characters 9 and 10 are the financial year. A collector that matched only the old format dropped every newer project without an error: 213 projects in these 11 pin codes, 15% of the 1,419 listed, and the most recent ones. The pipeline accepts both formats and counts every new-format project as a recent registration, with a test for each. Collection now also checks, pin code by pin code, that the number of projects read matches the count the portal itself reports.
 
 ## Limitations
 
@@ -86,5 +92,6 @@ pipeline/   config, inputs and validation, geometry, scoring, build, logging
 data/       sample inputs (ODbL), schema for optional inputs
 site/       the map page and its generated data
 tests/      unit and end-to-end tests with invented fixtures
+pune/       West Pune follow-up: page, analysis code, aggregate outputs
 docs/       screenshot
 ```
